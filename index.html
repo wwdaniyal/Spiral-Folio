@@ -31,6 +31,7 @@
     <link rel="stylesheet" href="assets/css/color.css">
     <!--<< Main.css >>-->
     <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/client-performance.css">
 </head>
 
 <body class="body-color">
@@ -292,10 +293,10 @@
                             <img src="assets/img/icon/40.svg" alt="">
                         </div>
                         <div class="content">
-                            <h4><a href="service.html">Branding</a></h4>
-                            <p>Details about Branding</p>
+                            <h4><a href="branding.html">Branding</a></h4>
+                            <p>Brand direction, visual identity, and guidelines.</p>
                         </div>
-                        <a href="service.html" class="theme-btn">
+                        <a href="branding.html" class="theme-btn" aria-label="See more about Branding">
                             See More
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
@@ -455,6 +456,67 @@
         </div>
     </section>
 
+     <!-- Experience Section Start -->
+    <section id="client-performance" class="section-padding" aria-labelledby="client-performance-title">
+        <div class="container">
+            <header class="cp-header">
+                <h2 id="client-performance-title">Client Performance</h2>
+                <p data-cp-source>META & Social Data</p>
+            </header>
+            <div class="cp-dashboard">
+                <div class="cp-row cp-overview">
+                    <div class="cp-card">
+                        <h3 id="cp-clients-title">Clients</h3>
+                        <ul class="cp-clients" aria-labelledby="cp-clients-title"></ul>
+                    </div>
+                    <div class="cp-card">
+                        <h3>Total Views</h3>
+                        <p class="cp-value" data-cp-metric="views"></p>
+                        <div data-cp-chart="views"></div>
+                    </div>
+                    <div class="cp-card">
+                        <h3>Total Leads</h3>
+                        <p class="cp-value" data-cp-metric="leads"></p>
+                        <div data-cp-chart="leads"></div>
+                    </div>
+                </div>
+                <div class="cp-row cp-details">
+                    <div class="cp-card">
+                        <h3>Activity Insights</h3>
+                        <p class="cp-period"><strong data-cp-client></strong><span data-cp-period></span></p>
+                        <ul class="cp-legend" aria-label="Chart legend">
+                            <li>Views</li>
+                            <li>Clicks</li>
+                        </ul>
+                        <div data-cp-chart="activity"></div>
+                    </div>
+                    <div class="cp-card">
+                        <h3>Reach &amp; Engagement</h3>
+                        <dl class="cp-reach">
+                            <div class="cp-reach-total">
+                                <dt>Total Reach</dt>
+                                <dd class="cp-value" data-cp-metric="reach"></dd>
+                            </div>
+                            <div>
+                                <dt>Impressions</dt>
+                                <dd data-cp-metric="impressions"></dd>
+                            </div>
+                            <div>
+                                <dt>Engagements</dt>
+                                <dd data-cp-metric="engagements"></dd>
+                            </div>
+                            <div>
+                                <dt>Engagement Rate</dt>
+                                <dd data-cp-metric="engagementRate"></dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+            <p class="visually-hidden" role="status" data-cp-status></p>
+        </div>
+    </section>
+
     <!-- Portfolio Gallery Start -->
     <section id="portfolio" class="project-section portfolio-gallery section-padding fix" aria-labelledby="portfolio-gallery-title">
         <div class="container">
@@ -569,7 +631,6 @@
         </div>
     </section>
 
-    <!-- Experience Section Start -->
     <!--<section class="experience-section-2 section-bg section-padding pb-0 fix">
         <div class="container">
             <div class="section-title text-center">
@@ -662,6 +723,7 @@
             </div>
         </div>
     </section>
+
 
     <!-- FAQs Section Start -->
     <!--<section class="faq-section faq-1 section-padding fix">
@@ -1129,6 +1191,8 @@
     <script src="assets/js/typed.min.js"></script>
     <!--<< Main.js >>-->
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/client-performance-data.js" defer></script>
+    <script src="assets/js/client-performance.js" defer></script>
 </body>
 
 </html>
