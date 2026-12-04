@@ -8,7 +8,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="Gramentheme">
-    <meta name="description" content="Explore branding services from Spiral Folio, including brand direction, visual identity, and brand guidelines.">
+    <meta name="description" content="Explore Spiral Studio branding, social media layouts, thumbnails, and selected design work.">
     <!-- ======== Page title ============ -->
     <title>Branding | Spiral Folio</title>
     <!--<< Favcion >>-->
@@ -34,7 +34,7 @@
     <link rel="stylesheet" href="assets/css/branding.css">
 </head>
 
-<body class="body-color">
+<body class="body-color branding-page">
 
    <!-- Preloader Start -->
     <div id="preloader" class="preloader">
@@ -89,7 +89,7 @@
 
     <!-- Offcanvas Area Start -->
     <div class="fix-area">
-        <div class="offcanvas__info">
+        <div class="offcanvas__info" id="mobile-navigation" inert>
             <div class="offcanvas__wrapper">
                 <div class="offcanvas__content">
                     <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
@@ -99,7 +99,7 @@
                             </a>
                         </div>
                         <div class="offcanvas__close">
-                            <button>
+                            <button type="button" aria-label="Close navigation menu">
                                 <i class="fas fa-times"></i>
                             </button>
                         </div>
@@ -108,7 +108,7 @@
                         Nullam dignissim, ante scelerisque the is euismod fermentum odio sem semper the is erat, a
                         feugiat leo urna eget eros. Duis Aenean a imperdiet risus.
                     </p>
-                    <div class="mobile-menu fix mb-3"></div>
+                    <!-- <div class="mobile-menu fix mb-3"></div> -->
                     <div class="offcanvas__contact">
                         <h4>Contact Info</h4>
                         <ul>
@@ -189,22 +189,15 @@
                                 </nav>
                         </div>
                     </div>
-                    <div class="header-right d-flex justify-content-end align-items-center">
-                        <a href="index.html#contact" class="theme-btn"> Hire Me
-                            <i class="fa-sharp fa-regular fa-arrow-right"></i>
-                        </a>
-                        <div class="header__hamburger d-xl-none my-auto">
-                            <div class="sidebar__toggle">
-                                <i class="fas fa-bars"></i>
-                            </div>
-                        </div>
-                    </div>
+                    <button type="button" class="sidebar__toggle d-xl-none" aria-label="Open navigation menu" aria-controls="mobile-navigation" aria-expanded="false">
+                        <i class="fas fa-bars" aria-hidden="true"></i>
+                    </button>
                 </div>
             </div>
         </div>
     </header>
 
-    <main>
+
     <!-- Breadcrumb-Section Start -->
     <section class="breadcrumb-wrapper fix bg-cover" style="background-image: url(assets/img/breadcrumb/bg.jpg);">
         <div class="star-shape float-bob-x">
@@ -216,112 +209,222 @@
         <div class="container">
             <div class="row">
                 <div class="page-heading">
-                    <h2 role="heading" aria-level="1">Branding</h2>
+                    <h2>Branding</h2>
                     <ul class="breadcrumb-list">
                         <li>
                             <a href="index.html">Home</a>
                         </li>
                         <li><i class="fa-solid fa-angle-right"></i></li>
-                        <li class="active" aria-current="page">Branding</li>
+                        <li class="active">Branding</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="service-section service-1 section-padding section-bg" aria-labelledby="branding-services">
+    <!-- InDex Page-->
+    <!--  EACH BRAND PORT  --> 
+    <main class="branding-layout">
+        <div class="branding-intro">
+            <p>Our Branding Services</p>
+            <h1>Wise Attestation</h1>
+        </div>
+        
+        <!-- SOCIAL MEDIA-->
+        <section aria-labelledby="branding-social">
+            <h2 id="branding-social">Social Media</h2>
+            <div class="swiper branding-social-slider" role="region" aria-label="Social media designs">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-2.png" alt="Red glass perfume bottle" loading="lazy" decoding="async"></div>
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-7.jpg" alt="Fashion portrait in cobalt blue" loading="lazy" decoding="async"></div>
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-3.jpg" alt="Green skincare bottles and jar" loading="lazy" decoding="async"></div>
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-8.jpg" alt="Fashion portrait in cobalt blue" loading="lazy" decoding="async"></div>
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-5.jpg" alt="Green skincare bottles and jar" loading="lazy" decoding="async"></div>
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-10.jpg" alt="Fashion portrait in cobalt blue" loading="lazy" decoding="async"></div>
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-11.jpg" alt="Green skincare bottles and jar" loading="lazy" decoding="async"></div>
+                    <div class="swiper-slide branding-tile"><img src="assets/img/branding-wa/p-9.jpg" alt="Orange sneaker" loading="lazy" decoding="async"></div>
+                </div>
+            </div>
+            <!-- <div class="branding-slider-controls">
+                <button type="button" data-branding-play aria-label="Pause social media autoplay">Pause</button>
+            </div> -->
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <section aria-labelledby="branding-highlights">
+            <h2 id="branding-highlights">Highlights</h2>
+            <div class="branding-grid branding-highlights">
+                <div class="branding-tile"><img src="assets/img/branding-wa/hl-9.png" alt="Speckled ceramic mug" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/hl-10.png" alt="Lemons on a yellow backdrop" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/hl-1.png" alt="Folds of lilac fabric" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/hl-2.png" alt="Green leaf with water droplets" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/hl-3.png" alt="Glossy red chair" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/hl-4.png" alt="Cobalt blue headphones" loading="lazy" decoding="async"></div>
+            </div>
+        </section>
+
+        <!-- Brand Story & Details -->
+        <section aria-labelledby="branding-story">
+            <h2 id="branding-story">Brand Story &amp; Details</h2>
+            <div class="branding-grid branding-story">
+                <div class="branding-tile branding-story-feature"><img src="assets/img/branding-wa/logo.jpeg" alt="Blank paper stationery" loading="lazy" decoding="async"></div>
+                <div class="branding-grid branding-story-details">
+                    <div>
+                        <h2>Yaha b likh sakty hy</h2>
+                        <p>jo dil kary wo likho pr brand kliye piyar sy</p>
+                    </div>
+                    <div>
+                        <h2>ye tw mazy ki bt hai</h2>
+                        <p>uuuuuuuuuuuuuuuuuuuuuuf yaha b likhna hai</p>
+                    </div>
+                    <div>
+                        <h2>ye ek heading hai</h2>
+                        <p>aur yaha b likh sakty ho hahhaahahahahahaha</p>
+                    </div>
+                    <div>
+                        <h2>kasam sy ye last wali hai</h2>
+                        <p>badsha hota hai wo mar jaata hai kahani khatam paisa hazam</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thumbnails -->
+        <section aria-labelledby="branding-thumbnails">
+            <h2 id="branding-thumbnails">Thumbnails</h2>
+            <div class="branding-grid branding-portraits">
+                <div class="branding-tile"><img src="assets/img/branding-wa/tm-1.jpg" alt="White cosmetics tube" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/tm-2.jpg" alt="Brushed silver lamp" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/tm-3.jpg" alt="Orange beverage can with condensation" loading="lazy" decoding="async"></div>
+                <div class="branding-tile"><img src="assets/img/branding-wa/tm-4.jpg" alt="Polished chrome kettle" loading="lazy" decoding="async"></div>
+            </div>
+        </section>
+
+        <!-- Best Performing Content -->
+        <section aria-labelledby="branding-performance">
+            <h2 id="branding-performance">Best Performing Content</h2>
+            <div class="branding-grid branding-performance">
+                <div class="branding-performance-copy">
+                    <h3>KOI HEADING</h3>
+                    <p>Yaha supporting text aaye ga jasy movies main actors hero ko support krty hy bai supporting actors hi asal kam hi wo krty hy warna HERO krta kia hai fazol kamo K elaws fazol kamo k elawa.</p>
+                    <p>ab tm spider man main uncle ko hi dekh jo wo bechary maary tw apna MAKAR-MANOS phr hero bana warna wo tw underground fights krta aur criminal hi banta.</p>
+                    <p>jb itna kuch sunn hi liya hai tw ye b sunn lo k. ab tak tm kuch b nhi sunn rahy thy tm parh rahy thy aur ye bai hai apna skill k hum apni chez krwaty hyjasy ye is brand ki top P-C hy.</p>
+                </div>
+                <div class="branding-tile branding-reel">
+                    <video controls playsinline preload="metadata" aria-label="Sample reel of a flower">
+                        <source src="assets/img/branding-samples/sample-reel.mp4" type="video/mp4">
+                        <a href="assets/img/branding-samples/sample-reel.mp4">Open the sample reel</a>
+                    </video>
+                </div>
+                <figure class="branding-performance-static">
+                    <div class="branding-tile"><img src="assets/img/portfolio-gallery/soso.png" alt="Fashion portrait of a model in a red suit" loading="lazy" decoding="async"></div>
+                    <figcaption>
+                        <p>ab yaha b hum kuch likh sakty hy janab. boly tw jhakas.</p>
+                        <p>SPIRAL kA NAARA <br> VIRAL HO CLINET HUMARA</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="branding-banners" aria-labelledby="branding-work">
+            <h2 id="branding-work">YAHA kuch MOCKUPS</h2>
+            <div class="swiper branding-work-slider" role="region" aria-label="Branding design samples">
+                <div class="swiper-wrapper">
+                    <a class="swiper-slide branding-tile" href="assets/img/branding-samples/red-perfume.jpg" aria-label="Open full image: Red glass perfume bottle"><img src="assets/img/branding-samples/red-perfume.jpg" alt="Red glass perfume bottle" loading="lazy" decoding="async"></a>
+                    <a class="swiper-slide branding-tile" href="assets/img/branding-samples/green-cafe.jpg" aria-label="Open full image: Green café interior"><img src="assets/img/branding-samples/green-cafe.jpg" alt="Green café interior" loading="lazy" decoding="async"></a>
+                    <a class="swiper-slide branding-tile" href="assets/img/branding-samples/green-skincare.jpg" aria-label="Open full image: Green skincare bottles and jar"><img src="assets/img/branding-samples/green-skincare.jpg" alt="Green skincare bottles and jar" loading="lazy" decoding="async"></a>
+                    <a class="swiper-slide branding-tile" href="assets/img/branding-samples/orange-can.jpg" aria-label="Open full image: Orange beverage can with condensation"><img src="assets/img/branding-samples/orange-can.jpg" alt="Orange beverage can with condensation" loading="lazy" decoding="async"></a>
+                    <a class="swiper-slide branding-tile" href="assets/img/branding-samples/paper-stationery.jpg" aria-label="Open full image: Blank paper stationery"><img src="assets/img/branding-samples/paper-stationery.jpg" alt="Blank paper stationery" loading="lazy" decoding="async"></a>
+                </div>
+            </div>
+            <!-- <div class="branding-slider-controls">
+                <button type="button" data-branding-prev>Previous</button>
+                <button type="button" data-branding-play>Pause</button>
+                <button type="button" data-branding-next>Next</button>
+            </div> -->
+        </section>
+    </main>
+
+
+        <!-- Footer Section Start -->
+    <footer class="footer-section fix">
+       <div class="bg-shape">
+        <img src="assets/img/footer/bg-shape.png" alt="img">
+       </div>
+       <div class="mycustom-marque">
+              <div class="scrolling-wrap style-2">
+               <div class="comm">
+                   <div></div>
+                   <div class="cmn-textslide">Have a In Mind? Lets Work</div>
+                   <div class="cmn-textslide">TOGETHER</div>
+               </div>
+               <div class="comm">
+                   <div></div>
+                   <div class="cmn-textslide">Have a In Mind? Lets Work</div>
+                   <div class="cmn-textslide">TOGETHER</div>
+               </div>
+               <div class="comm">
+                   <div></div>
+                   <div class="cmn-textslide">Have a In Mind? Lets Work</div>
+                   <div class="cmn-textslide">TOGETHER</div>
+               </div>
+           </div>
+       </div>
         <div class="container">
-            <div class="section-title text-center">
-                <h2 id="branding-services">Brand Identity &amp; Design</h2>
-                <p>A visual identity that stays consistent across your website, social channels, and print materials.</p>
+            <div class="footer-widget-wrapper">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="footer-item">
+                            <a href="index.html" class="footer-logo wow fadeInUp" data-wow-delay=".3s">
+                                <img src="assets/img/logo/logo-black.svg" alt="img">
+                            </a>
+                            <ul class="footer-list-items wow fadeInUp" data-wow-delay=".5s">
+                                <li>
+                                    <a href="index.html#about">ABOUT ME</a>
+                                </li>
+                                <li>
+                                    <a href="service.html">SERVICES</a>
+                                </li>
+                                <li>
+                                    <a href="index.html#portfolio">PORTFOLIO</a>
+                                </li>
+                                <li>
+                                    <a href="index.html#contact">CONTACT US</a>
+                                </li>
+                            </ul>
+                            <ul class="social-icon wow fadeInUp" data-wow-delay=".3s">
+                                <li>
+                                    <i class="fab fa-facebook-f"></i>
+                                    Facebook
+                                </li>
+                                <li>
+                                   <i class="fa-brands fa-twitter"></i>
+                                    Twitter
+                                </li>
+                                <li>
+                                   <i class="fa-brands fa-linkedin-in"></i>
+                                    Linkedin
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="service-wrapper">
-                <div class="services-item">
-                    <div class="head"><h4>Brand Direction</h4></div>
-                    <div class="text"><p>Define your audience, positioning, and the tone your brand should communicate.</p></div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-wrapper">
+                    <p>Copyright©<span>2026 Spiral. All rights reserved.</span></p>
+                    <ul class="footer-list wow fadeInUp" data-wow-delay=".5s">
+                        <li>
+                            Terms & Conditions
+                        </li>
+                        <li>
+                            Privacy Policy
+                        </li>
+                    </ul>
                 </div>
-                <div class="services-item">
-                    <div class="head"><h4>Visual Identity</h4></div>
-                    <div class="text"><p>Develop a logo, color palette, and typography that work together across formats.</p></div>
-                </div>
-                <div class="services-item">
-                    <div class="head"><h4>Brand Guidelines</h4></div>
-                    <div class="text"><p>Document how to use your identity across social media, marketing materials, and print.</p></div>
-                </div>
-            </div>
-            <div class="text-center mt-5">
-                <a href="index.html#contact" class="theme-btn">Discuss Your Branding Project</a>
             </div>
         </div>
-    </section>
-    <div class="branding-gallery container section-padding">
-        <section aria-labelledby="branding-work">
-            <div class="branding-section-heading">
-                <h2 id="branding-work">Selected Design Work</h2>
-                
-            </div>
-            <div class="swiper branding-work-slider" role="region" aria-label="Selected design images">
-                <div class="swiper-wrapper">
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso-04.png" aria-label="Open design sample 1"><img src="assets/img/portfolio-gallery/soso-04.png" alt="" loading="lazy"></a>
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso-02.png" aria-label="Open design sample 2"><img src="assets/img/portfolio-gallery/soso-02.png" alt="" loading="lazy"></a>
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso-03.png" aria-label="Open design sample 3"><img src="assets/img/portfolio-gallery/soso-03.png" alt="" loading="lazy"></a>
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso-01.jpg" aria-label="Open design sample 4"><img src="assets/img/portfolio-gallery/soso-01.jpg" alt="" loading="lazy"></a>
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso.png" aria-label="Open design sample 5"><img src="assets/img/portfolio-gallery/soso.png" alt="" loading="lazy"></a>
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso-03.png" aria-label="Open design sample 3"><img src="assets/img/portfolio-gallery/soso-03.png" alt="" loading="lazy"></a>
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso-01.jpg" aria-label="Open design sample 4"><img src="assets/img/portfolio-gallery/soso-01.jpg" alt="" loading="lazy"></a>
-                    <a class="swiper-slide" href="assets/img/portfolio-gallery/soso.png" aria-label="Open design sample 5"><img src="assets/img/portfolio-gallery/soso.png" alt="" loading="lazy"></a>
-                </div>
-                <!-- <div class="branding-slider-controls">
-                    <button type="button" data-branding-prev>Previous</button>
-                    <button type="button" data-branding-play>Pause</button>
-                    <button type="button" data-branding-next>Next</button>
-                </div> -->
-            </div>
-        </section>
-
-        <section aria-labelledby="branding-process">
-            <div class="branding-section-heading">
-                <h2 id="branding-process">Behind the Design</h2>
-            </div>
-            <div class="branding-process-grid">
-                <article class="branding-feature">
-                    <img src="assets/img/portfolio-gallery/soso.png" alt="" loading="lazy">
-                    <h3>From visual direction to a finished layout</h3>
-                    <p>Color, typography, imagery, and spacing give a brand a recognizable look across its materials.</p>
-                </article>
-                <div class="branding-notes">
-                    <article>
-                        <span class="fa-solid fa-compass" aria-hidden="true"></span>
-                        <div><h3>Define the direction</h3><p>Start with the audience and the message the brand needs to communicate.</p></div>
-                    </article>
-                    <article>
-                        <span class="fa-solid fa-palette" aria-hidden="true"></span>
-                        <div><h3>Build the visual system</h3><p>Choose colors, typography, and imagery that work together.</p></div>
-                    </article>
-                    <article>
-                        <span class="fa-solid fa-layer-group" aria-hidden="true"></span>
-                        <div><h3>Apply it across formats</h3><p>Adapt the system for web, social media, and print.</p></div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section aria-labelledby="branding-highlights">
-            <div class="branding-section-heading">
-                <h2 id="branding-highlights">Branding Highlights</h2>
-            </div>
-            <div class="branding-highlight-grid">
-                <div>
-                    <h3>Identity in use</h3>
-                    <p>See how typography, color, and composition carry a visual identity across layouts.</p>
-                    <a href="index.html#contact">Discuss a branding project</a>
-                </div>
-                <img src="assets/img/portfolio-gallery/soso-02.png" alt="Spiral Folio design sample highlighting typography and composition" loading="lazy">
-                <img src="assets/img/portfolio-gallery/soso-04.png" alt="Spiral Folio design sample highlighting color and layout" loading="lazy">
-            </div>
-        </section>
-    </div>
-    </main>
+    </footer>
 
     <!--<< All JS Plugins >>-->
     <script src="assets/js/jquery-3.7.1.min.js"></script>
@@ -349,5 +452,4 @@
     <!--<< Main.js >>-->
     <script src="assets/js/main.js"></script>
 </body>
-
 </html>

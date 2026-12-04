@@ -1,45 +1,49 @@
 (() => {
-    const gallery = document.querySelector('.branding-work-slider');
-    const playback = gallery.querySelector('[data-branding-play]');
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const slider = new Swiper(gallery, {
-        slidesPerView: 1,
-        spaceBetween: 16,
-        rewind: true,
-        speed: reducedMotion ? 0 : 400,
-        breakpoints: {
-            576: { slidesPerView: 2 },
-            992: { slidesPerView: 3 },
-            1200: { slidesPerView: 4 }
-        },
-        keyboard: { enabled: true, onlyInViewport: true },
-        a11y: { slideRole: 'link' },
-        navigation: {
-            prevEl: gallery.querySelector('[data-branding-prev]'),
-            nextEl: gallery.querySelector('[data-branding-next]')
-        },
-        autoplay: {
-            enabled: !reducedMotion,
-            delay: 3500,
-            pauseOnMouseEnter: false,
-            disableOnInteraction: false
+
+    document.querySelectorAll('.branding-social-slider, .branding-work-slider').forEach((gallery) => {
+        const section = gallery.closest('section');
+        const playback = section.querySelector('[data-branding-play]');
+        const isSocial = gallery.classList.contains('branding-social-slider');
+
+        const slider = new Swiper(gallery, {
+            slidesPerView: isSocial ? 2 : 1,
+            spaceBetween: isSocial ? 16 : 12,
+            loop: isSocial,
+            rewind: !isSocial,
+            speed: reducedMotion ? 0 : 400,
+            breakpoints: { 768: { slidesPerView: isSocial ? 4 : 2, spaceBetween: 16 } },
+            keyboard: { enabled: !isSocial, onlyInViewport: true },
+            a11y: isSocial ? {} : { slideRole: 'link' },
+            navigation: {
+                prevEl: section.querySelector('[data-branding-prev]'),
+                nextEl: section.querySelector('[data-branding-next]')
+            },
+            autoplay: {
+                enabled: !reducedMotion,
+                delay: 3500,
+                pauseOnMouseEnter: true,
+                disableOnInteraction: false
+            }
+        });
+
+        if (!playback) return;
+
+        function updatePlaybackLabel() {
+            const label = slider.autoplay.running ? 'Pause' : 'Play';
+            playback.textContent = label;
+            if (isSocial) playback.setAttribute('aria-label', label + ' social media autoplay');
         }
-    });
 
-    if (!playback) return;
-
-    function updatePlaybackLabel() {
-        playback.textContent = slider.autoplay.running ? 'Pause' : 'Play';
-    }
-
-    playback.addEventListener('click', () => {
-        if (slider.autoplay.running) slider.autoplay.stop();
-        else slider.autoplay.start();
+        playback.addEventListener('click', () => {
+            if (slider.autoplay.running) slider.autoplay.stop();
+            else slider.autoplay.start();
+            updatePlaybackLabel();
+        });
+        gallery.querySelector('.swiper-wrapper').addEventListener('focusin', () => {
+            slider.autoplay.stop();
+            updatePlaybackLabel();
+        });
         updatePlaybackLabel();
     });
-    gallery.querySelector('.swiper-wrapper').addEventListener('focusin', () => {
-        slider.autoplay.stop();
-        updatePlaybackLabel();
-    });
-    updatePlaybackLabel();
 })();

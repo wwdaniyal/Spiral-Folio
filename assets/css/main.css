@@ -6994,3 +6994,108 @@ input.main-search-input::placeholder {
 .slide-btn .array-next:hover i {
   transform: rotate(0);
 }/*# sourceMappingURL=main.css.map */
+
+@media (max-width: 1199px) {
+  .header-1 .container-fluid,
+  .header-1.style-new .container-fluid {
+    padding-inline: clamp(1rem, 4vw, 2rem);
+  }
+
+  .header-main .sidebar__toggle {
+    display: inline-grid;
+    min-width: 44px;
+    min-height: 44px;
+    place-items: center;
+    flex-shrink: 0;
+    color: var(--white);
+  }
+
+  .header-main .logo {
+    min-width: 0;
+  }
+
+  .header-main .logo img {
+    max-width: min(100%, 44vw);
+    height: auto;
+  }
+
+  .offcanvas__info {
+    max-width: 100%;
+    height: 100dvh;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-2 .hero-content-wrappers p {
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .hero-2 .hero-content-wrappers .hero-content-left .hero-btn {
+    gap: 1rem;
+  }
+
+  .hero-2 .hero-btn .social,
+  .contact-1 .social .social-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .5rem;
+  }
+
+  .footer-widget-wrapper-2 .footer-text h2 {
+    font-size: clamp(2.75rem, 11vw, 5.625rem);
+    letter-spacing: -.02em;
+  }
+
+  .footer-bottom .footer-bottom-wrapper {
+    text-align: center;
+  }
+
+  .service-wrapper .services-item {
+    display: grid;
+    gap: .75rem;
+  }
+
+  .service-wrapper .services-item .head,
+  .service-wrapper .services-item .text {
+    width: auto;
+    min-width: 0;
+  }
+
+  .service-wrapper .services-item .text br {
+    display: none;
+  }
+
+  .awards-wrapper .awards-item .content,
+  .contact-1 .contact-item-wrapper .content,
+  .offcanvas__contact-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-1 .contact-form {
+    padding: clamp(1rem, 4vw, 2rem);
+  }
+
+  .contact-1 .contact-form .contact-box input,
+  .contact-1 .contact-form .contact-box textarea {
+    font-size: max(1rem, 16px);
+  }
+
+  .portfolio-gallery .row {
+    --bs-gutter-x: .75rem;
+    --bs-gutter-y: .75rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .header-main .header-right > .theme-btn {
+    display: none;
+  }
+
+  .section-title h2,
+  .breadcrumb-wrapper .page-heading h2 {
+    overflow-wrap: anywhere;
+  }
+}

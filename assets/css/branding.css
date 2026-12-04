@@ -1,66 +1,263 @@
-﻿.branding-gallery { display: grid; gap: clamp(2.75rem, 7vw, 5rem); }
-.branding-section-heading {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: .75rem 1.5rem;
-    margin-bottom: 1.25rem;
+body.branding-page {
+    background: #000;
+    color: #fff;
 }
-.branding-gallery h2 { font-size: clamp(1.65rem, 4vw, 2.5rem); }
-.branding-gallery h3 { font-size: 1.125rem; margin-bottom: .35rem; }
-.branding-section-heading a, .branding-highlight-grid a { text-decoration: underline; text-underline-offset: .25em; }
-.branding-gallery a:focus-visible { outline: 2px solid var(--theme); outline-offset: 4px; }
-.branding-process-grid, .branding-highlight-grid { display: grid; gap: 1rem; }
-.branding-gallery > section[aria-labelledby="branding-work"] { min-width: 0; }
-.branding-work-slider .swiper-slide:focus-visible { outline-offset: -3px; border-radius: .75rem; }
-.branding-slider-controls { display: flex; justify-content: end; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+
+.branding-layout {
+    --branding-gap: clamp(.65rem, 1.35vw, 1.65rem);
+    --branding-radius: clamp(.45rem, .82vw, 1rem);
+    --branding-gray: #cfcdcd;
+    --branding-red: #e31b23;
+    width: 92%;
+    max-width: 112rem;
+    margin-inline: auto;
+    padding-block: clamp(8.5rem, 10vw, 12rem) clamp(4rem, 10vw, 12rem);
+}
+
+.branding-layout :is(h1, h2, h3, p) {
+    color: inherit;
+    margin: 0;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.branding-intro {
+    margin-bottom: clamp(3rem, 5.5vw, 6.5rem);
+    text-align: center;
+}
+
+.branding-intro p {
+    font-size: clamp(1rem, 2.5vw, 3rem);
+    text-transform: uppercase;
+}
+
+.branding-intro h1 {
+    margin-top: clamp(.9rem, 2vw, 2.35rem);
+    font-size: clamp(3rem, 7vw, 8.25rem);
+    font-weight: 800;
+    line-height: 1.06;
+}
+
+.branding-layout > section + section {
+    margin-top: clamp(1.6rem, 2.4vw, 3rem);
+}
+
+.branding-layout h2 {
+    margin: 0 0 clamp(1rem, 2.1vw, 2.5rem) 4.4%;
+    font-size: clamp(1.35rem, 2.65vw, 3.25rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.branding-grid {
+    display: grid;
+    gap: var(--branding-gap);
+}
+
+.branding-tile {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: var(--branding-radius);
+    background: var(--branding-gray);
+}
+
+.branding-tile img,
+.branding-reel video {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#branding-social,
+#branding-highlights {
+    text-transform: uppercase;
+}
+
+.branding-portraits {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.branding-social-slider .swiper-slide,
+.branding-performance-static > .branding-tile {
+    aspect-ratio: 4 / 5;
+}
+
+.branding-performance > .branding-reel {
+    aspect-ratio: 9 / 16;
+}
+
+.branding-social-slider .swiper-slide { height: auto; }
+
+[aria-labelledby="branding-thumbnails"] .branding-tile {
+    aspect-ratio: 9 / 16;
+}
+
+.branding-highlights {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    margin-inline: 1.35%;
+}
+
+.branding-highlights .branding-tile {
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
+
+.branding-story {
+    grid-template-columns: 805fr 884fr;
+    margin-inline: 1.35%;
+}
+
+.branding-story-feature { aspect-ratio: 805 / 663; }
+
+.branding-story-details {
+    grid-template-rows: repeat(4, minmax(auto, 1fr));
+}
+
+.branding-story-details > div {
+    display: grid;
+    align-content: center;
+    gap: .35rem;
+    padding: clamp(.75rem, 1.5vw, 1.5rem);
+    border: 1px solid #333;
+    border-radius: var(--branding-radius);
+    overflow-wrap: anywhere;
+}
+
+.branding-story-details h2 {
+    margin: 0;
+    font-size: clamp(1.25rem, 2.25vw, 2.5rem);
+}
+
+.branding-story-details p {
+    font-size: 1rem;
+    line-height: 1.45;
+}
+
+.branding-performance {
+    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+    align-items: start;
+}
+
+.branding-performance-copy {
+    padding-inline: 11% 1%;
+}
+
+.branding-performance-static {
+    display: grid;
+    gap: var(--branding-gap);
+    min-width: 0;
+    margin: 0;
+}
+
+.branding-performance h3 {
+    margin-bottom: .35em;
+    font-size: clamp(1.7rem, 5.4vw, 6.5rem);
+    font-weight: 500;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.branding-performance p {
+    font-size: clamp(1rem, 1.6vw, 1.9rem);
+    line-height: 1.35;
+}
+
+.branding-performance p + p { margin-top: 1em; }
+
+.branding-work-slider {
+    width: 100%;
+    min-width: 0;
+}
+
+.branding-work-slider .swiper-wrapper {
+    align-items: flex-start;
+}
+
+.branding-banners h2 {
+    margin-left: 0;
+    text-align: center;
+    font-size: clamp(1.9rem, 5.25vw, 6.2rem);
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.branding-work-slider .swiper-slide {
+    display: block;
+    height: auto;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+}
+
+.branding-work-slider .swiper-slide:nth-child(odd) {
+    background: var(--branding-red);
+}
+
+.branding-work-slider img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.branding-work-slider .swiper-slide:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: -4px;
+}
+
+.branding-slider-controls {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: 1rem;
+}
+
 .branding-slider-controls button {
     min-height: 44px;
     padding: .4rem .85rem;
-    border: 1px solid #61413f;
+    border: 1px solid #aaa;
     border-radius: .5rem;
-    color: var(--white);
-    background: #211e1e;
+    color: #fff;
+    background: #181818;
 }
-.branding-slider-controls button:hover, .branding-slider-controls button:focus-visible {
-    border-color: var(--theme);
+
+.branding-slider-controls button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
 }
-.branding-gallery img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    border-radius: .75rem;
-    background: #211e1e;
-}
-.branding-work-slider img, .branding-highlight-grid img { aspect-ratio: 4 / 5; }
-.branding-work-slider img { object-fit: contain; }
-.branding-process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
-.branding-feature img { aspect-ratio: 16 / 10; margin-bottom: 1rem; }
-.branding-notes { display: grid; align-content: start; gap: .75rem; }
-.branding-notes article {
-    display: grid;
-    grid-template-columns: 2.75rem minmax(0, 1fr);
-    align-items: start;
-    gap: .875rem;
-    padding: 1rem;
-    border: 1px solid #373131;
-    border-radius: .75rem;
-}
-.branding-notes span {
-    display: grid;
-    place-items: center;
-    aspect-ratio: 1;
-    border-radius: .5rem;
-    background: #321d1d;
-    color: var(--white);
-}
-.branding-highlight-grid { grid-template-columns: 1.15fr 1fr .85fr; align-items: start; }
-.branding-highlight-grid p { margin-bottom: .75rem; }
 
 @media (max-width: 767px) {
-    .branding-highlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .branding-process-grid { grid-template-columns: 1fr; }
-    .branding-highlight-grid > div { grid-column: 1 / -1; }
+    .branding-layout h2 { margin-left: 0; }
+
+    .branding-banners h2 {
+        margin-bottom: .85rem;
+        font-size: clamp(1.4rem, 6vw, 2.5rem);
+        overflow-wrap: anywhere;
+    }
+    .branding-portraits, .branding-performance {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .branding-highlights { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .branding-highlights, .branding-story { margin-inline: 0; }
+    .branding-story { grid-template-columns: minmax(0, 1fr); }
+    .branding-story-details { grid-template-rows: none; }
+    .branding-performance-copy {
+        grid-column: 1 / -1;
+        padding: 0;
+    }
+}
+
+@media (max-width: 479px) {
+    .branding-intro h1 {
+        font-size: clamp(2.25rem, 11vw, 3rem);
+        overflow-wrap: anywhere;
+    }
+
+    .branding-performance {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }

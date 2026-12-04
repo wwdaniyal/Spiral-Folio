@@ -16,13 +16,33 @@
     $(".offcanvas__close,.offcanvas__overlay").on("click", closeSidebar);
     $(".mobile-menu").on("click", "a[href]:not(.mean-expand):not(.meanmenu-reveal)", closeSidebar);
 
+    const mobileToggle = $(".header-main .sidebar__toggle");
+    const mobileNavigation = $("#mobile-navigation");
+    const closeNavigationButton = mobileNavigation.find(".offcanvas__close button");
+
     function closeSidebar() {
-      $(".offcanvas__info").removeClass("info-open");
+      mobileToggle.attr("aria-expanded", "false");
+      if (mobileNavigation.has(document.activeElement).length) {
+        mobileToggle.filter(":visible").trigger("focus");
+      }
+      mobileNavigation.attr("inert", "").removeClass("info-open");
       $(".offcanvas__overlay").removeClass("overlay-open");
     }
-    $(".sidebar__toggle").on("click", function () {
-      $(".offcanvas__info").addClass("info-open");
+    mobileToggle.on("click", function () {
+      mobileToggle.attr("aria-expanded", "true");
+      mobileNavigation.removeAttr("inert").addClass("info-open");
+      closeNavigationButton.trigger("focus");
       $(".offcanvas__overlay").addClass("overlay-open");
+    });
+
+    $documentOn.on("keydown", function (event) {
+      if (event.key === "Escape" && mobileNavigation.hasClass("info-open")) {
+        closeSidebar();
+      }
+    });
+
+    window.matchMedia("(min-width: 1200px)").addEventListener("change", function (event) {
+      if (event.matches) closeSidebar();
     });
 
     //>> Body Overlay Js Start <<//
