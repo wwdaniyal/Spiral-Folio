@@ -98,7 +98,6 @@
   }
 
   .section-title {
-    span,
     h2 {
       color: $white;
     }
@@ -123,7 +122,7 @@
 
     span {
       color: #bbbbbc;
-      font-family: Manrope;
+      font-family: $body-font;
       font-size: 16px;
       font-style: normal;
       font-weight: 600;
@@ -226,7 +225,7 @@
   
       .text {
         color: #bbbcbd;
-        font-family: Manrope;
+        font-family: $body-font;
         font-size: 16px;
         font-style: normal;
         font-weight: 600;
@@ -295,10 +294,6 @@
 
   .client-content {
     .section-title {
-      span {
-        color: $white;
-      }
-
       h2 {
         color: $white;
       }

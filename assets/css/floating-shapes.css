@@ -1,0 +1,75 @@
+.has-section-accent {
+    position: relative;
+    isolation: isolate;
+}
+
+.section-accent {
+    position: absolute;
+    z-index: -1;
+    height: auto;
+    pointer-events: none;
+}
+
+.section-accent--performance,
+.section-accent--home-footer,
+.section-accent--folio-hero {
+    width: clamp(1.4rem, 3vw, 3.25rem);
+    opacity: .6;
+}
+
+.section-accent--performance {
+    top: clamp(1rem, 3vw, 3rem);
+    right: 9%;
+}
+
+.section-accent--home-footer {
+    top: 12%;
+    left: 8%;
+}
+
+.section-accent--folio-hero {
+    top: 48%;
+    left: 12%;
+}
+
+.section-accent--home-work,
+.section-accent--branding,
+.section-accent--pricing {
+    width: clamp(3rem, 8vw, 7rem);
+}
+
+.section-accent--home-work {
+    top: clamp(1rem, 3vw, 3rem);
+    right: 9%;
+}
+
+.section-accent--branding {
+    top: clamp(2rem, 5vw, 5rem);
+    right: 7%;
+}
+
+.section-accent--pricing {
+    top: 2%;
+    right: 8%;
+}
+
+@media (max-width: 767px) {
+    .section-accent--folio-hero {
+        top: auto;
+        bottom: 14%;
+        left: 8%;
+    }
+
+    .section-accent--home-work,
+    .section-accent--pricing {
+        right: 6%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .section-accent,
+    .folio-work-line,
+    .hero-2 :is(.float-bob-x, .float-bob-y) {
+        animation: none;
+    }
+}

@@ -1,0 +1,133 @@
+.folio-page {
+    background: #000;
+    color: #fff;
+}
+
+.folio-hero {
+    background-color: #110709;
+    background-image: linear-gradient(180deg, #12090ac7, #0b0506e6), url("../img/breadcrumb/bg.jpg");
+}
+
+.design-folio {
+    padding: clamp(2.5rem, 6vw, 6rem) 5% clamp(5rem, 10vw, 10rem);
+    background: radial-gradient(ellipse at 55% 2%, #2a0e12 0%, transparent 45%);
+}
+
+.folio-intro {
+    max-width: 72rem;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.folio-intro h1 {
+    margin: .18em 0 .14em;
+    color: #fff;
+    font-size: clamp(3.25rem, 10vw, 9rem);
+    font-weight: 800;
+    line-height: .98;
+    letter-spacing: -.065em;
+}
+
+.folio-intro h1 span {
+    color: var(--theme);
+}
+
+.folio-intro p {
+    color: #d4c9c9;
+}
+
+.folio-jump {
+    display: inline-grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    margin-top: 1.5rem;
+    border: 1px solid #ffffff70;
+    border-radius: 50%;
+    color: #fff;
+}
+
+.folio-jump:is(:hover, :focus-visible) {
+    border-color: var(--theme);
+    color: var(--theme);
+}
+
+#folio-work {
+    max-width: 74rem;
+    margin-inline: auto;
+    scroll-margin-top: 7rem;
+}
+
+#folio-work-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0 0 clamp(1.4rem, 3vw, 3rem);
+    padding-top: 1.25rem;
+    border-top: 1px solid #ffffff42;
+    color: #fff;
+    font-size: clamp(1.6rem, 4vw, 3.5rem);
+    line-height: 1.1;
+}
+
+.folio-work-line {
+    flex: 0 0 auto;
+    width: clamp(2.6rem, 8vw, 6rem);
+    height: auto;
+    margin-right: 1rem;
+}
+
+.folio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(.85rem, 4vw, 4.5rem);
+}
+
+.folio-art {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border: 1px solid #ffffff38;
+    border-radius: clamp(.6rem, 1.6vw, 1.4rem);
+    background: #201c1c;
+}
+
+.folio-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.folio-art i {
+    position: absolute;
+    right: .65rem;
+    bottom: .65rem;
+    display: grid;
+    place-items: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    background: #000c;
+    color: #fff;
+    font-size: .8rem;
+}
+
+.folio-art:is(:hover, :focus-visible) {
+    border-color: var(--theme);
+}
+
+.folio-art:focus-visible,
+.folio-jump:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+    .folio-art:nth-child(even) {
+        margin-top: clamp(1.5rem, 4vw, 3.25rem);
+    }
+}

@@ -227,7 +227,7 @@
 
           .text {
             font-size: 14px;
-            font-family: Manrope;
+            font-family: $body-font;
             font-weight: 600;
             line-height: 24px;
           }
@@ -325,15 +325,6 @@
 
   .hero-content-wrappers {
     text-align: center;
-
-      h6 {
-        color: $theme-color;
-        padding: 8px 24px;
-        border: $border-color-2;
-        border-radius: 100px;
-        display: inline-block;
-        text-align: center;
-    }
 
     h1 {
       color: $white;
@@ -512,7 +503,7 @@
     }
 
     a {
-      font-family: Manrope;
+      font-family: $body-font;
       font-size: 16px;
       font-weight: 600;
       color: rgba(249, 249, 249, 0.50);

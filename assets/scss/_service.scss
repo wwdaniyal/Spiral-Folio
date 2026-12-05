@@ -39,10 +39,6 @@
   }
 
   .section-title {
-    span {
-      color: $white;
-    }
-
     h2 {
       color: $white;
 
@@ -86,7 +82,7 @@
       }
 
       span {
-        font-family: Manrope;
+        font-family: $body-font;
         font-size: 20px;
         font-style: normal;
         font-weight: 700;
@@ -346,7 +342,7 @@
 
     a {
       color: $theme-color;
-      font-family: Manrope;
+      font-family: $body-font;
       font-size: 16px;
       font-style: normal;
       font-weight: 600;
@@ -386,7 +382,7 @@
           @include flex;
           justify-content: space-between;
           background-color: $bg-color;
-          font-family: Manrope;
+          font-family: $body-font;
           font-size: 16px;
           font-weight: 600;
           line-height: 24px;

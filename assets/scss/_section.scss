@@ -8,62 +8,30 @@
   @include breakpoint(max-md) {
     margin-bottom: 0;
   }
+}
 
-  span {
-    font-size: 20px;
-    font-family: $heading-font;
-    font-weight: 700;
-    color: $header-color;
-    background-clip: text;
-    line-height: 1;
-    display: inline-block;
-    margin-bottom: 10px;
-
-    img {
-      margin-right: 10px;
-      margin-left: 10px;
-    }
-
-    &.style-2 {
-      color: $theme-color;
-      padding: 8px 24px;
-      border: $border-color-2;
-      border-radius: 100px;
-
-      @include breakpoint(max-lg) {
-        padding: 5px 24px;
-      }
-    }
-
-    &.style-3 {
-      color: $theme-color;
-    }
-  }
-
-  h2 {
-    span {
-      color: $theme-color !important;
-      font-size: 56px;
-      line-height: 114%;
-      font-weight: 800;
-
-      @include breakpoint(max-xl) {
-        font-size: 40px;
-      }
-
-      @include breakpoint(max-lg) {
-        font-size: 35px;
-      }
-
-      @include breakpoint(max-md) {
-        font-size: 30px;
-      }
-
-      @include breakpoint(max-sm) {
-        font-size: 30px;
-      }
-    }
-  }
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 1.25rem;
+  border: var(--border-2);
+  border-radius: 100px;
+  color: var(--theme);
+  font-size: clamp(0.875rem, 2vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+.section-label img {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  object-fit: contain;
+}
+.section-title h2 span {
+  color: var(--theme);
 }
 
 .section-title-area {

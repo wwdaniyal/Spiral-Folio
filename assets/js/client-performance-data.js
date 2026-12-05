@@ -12,15 +12,16 @@
 const clientPerformanceData = {
     periods: {
         spring: { label: 'January–June 2026', months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'] },
-        autumn: { label: 'July–November 2026', months: ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'dec'] }
+        autumn: { label: 'July–November 2026', months: ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', ] }
     },
     clients: [
         {
-            name: 'FHRS', demo: true, period: 'autumn', reach: 1600000,
-            views: [12800, 32800, 13300, 51100, 140500, 626200],
-            leads: [18, 24, 20, 38, 31, 49],
-            clicks: [820, 940, 890, 1500, 1250, 1840],
-            impressions: [5100, 6400, 5800, 7600, 6800, 9100],
+            name: 'Travel, Tourism & Hospitality', demo: true, period: 'autumn', reach: 486320,
+     
+            views: [72450, 104680, 96320, 168450, 242350],
+            leads: [142, 218, 186, 326, 412],
+            clicks: [1840, 2680, 2340, 4280, 6420],
+            impressions: [5100, 6400, 5800, 7600, 6800],
             engagements: [480, 580, 505, 710, 620, 940]
         },
         {

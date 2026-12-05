@@ -12,7 +12,6 @@
   }
 
   .section-title {
-    span,
     h2 {
       color: $white;
     }
@@ -248,7 +247,7 @@
       }
 
       p {
-        font-family: Manrope;
+        font-family: $body-font;
         font-size: 20px;
         font-weight: 700;
         color: #bdbdbe;
