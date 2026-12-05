@@ -2189,6 +2189,11 @@ span {
   position: relative;
   z-index: 9;
 }
+.footer-section .scrolling-wrap .comm .cmn-textslide:not(:hover) {
+  color: rgba(255, 255, 255, 0.5);
+  -webkit-text-stroke-width: 0;
+  opacity: 1;
+}
 .footer-section .bg-shape {
   position: absolute;
   left: 0;
@@ -6356,8 +6361,27 @@ input.main-search-input::placeholder {
     display: none;
   }
 }
-.service-3 .service-item {
+.service-3 .service-card-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 24px;
   margin-top: 30px;
+}
+@media (min-width: 768px) {
+  .service-3 .service-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 992px) {
+  .service-3 .service-card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.service-3 .service-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
   padding: 48px 37px;
   border: var(--border);
@@ -6396,6 +6420,7 @@ input.main-search-input::placeholder {
   color: var(--theme);
 }
 .service-3 .service-item .theme-btn {
+  margin-top: auto;
   background: transparent;
   color: var(--white);
 }
