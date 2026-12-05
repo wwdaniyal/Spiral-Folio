@@ -34,9 +34,9 @@ Version: 1.0.0
 22. Testimonial
 --------------------------------------------------------------
 */
-@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400..900&display=swap");
 :root {
+  --font-family: "Montserrat", sans-serif;
   --body: #060606;
   --black: #000;
   --white: #fff;
@@ -58,7 +58,7 @@ Version: 1.0.0
   display: inline-block;
   vertical-align: middle;
   font-size: 16px;
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-family);
   font-weight: 600;
   padding: 20px 30px;
   border-radius: 100px;
@@ -132,7 +132,7 @@ Version: 1.0.0
     Template Default Fonts & Fonts Styles
  ---------------------------------------------- */
 body {
-  font-family: "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 400;
   line-height: 26px;
@@ -171,7 +171,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Big Shoulders Display", sans-serif;
+  font-family: var(--font-family);
   margin: 0px;
   padding: 0;
   color: var(--header);
@@ -593,7 +593,7 @@ span {
   color: var(--theme);
 }
 .about-wrapper-3 .about-content .about-btn .video-btn .textx {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-weight: 600;
 }
 
@@ -1621,7 +1621,6 @@ span {
     display: none;
   }
 }
-.experience-section .section-title span,
 .experience-section .section-title h2 {
   color: var(--white);
 }
@@ -1646,7 +1645,7 @@ span {
 }
 .experience-wrapper .experience-items span {
   color: #bbbbbc;
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-style: normal;
   font-weight: 600;
@@ -1749,7 +1748,7 @@ span {
 }
 .client-wrapper .client-items .client-item .text {
   color: #bbbcbd;
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-style: normal;
   font-weight: 600;
@@ -1805,9 +1804,6 @@ span {
   .client-wrapper-2 .client-item-wrapper {
     margin-right: 0;
   }
-}
-.client-wrapper-2 .client-content .section-title span {
-  color: var(--white);
 }
 .client-wrapper-2 .client-content .section-title h2 {
   color: var(--white);
@@ -2152,7 +2148,7 @@ span {
   font-weight: 800;
   line-height: 156px;
   letter-spacing: -1.24px;
-  font-family: "Big Shoulders Display", sans-serif;
+  font-family: var(--font-family);
   display: flex;
   align-items: center;
   gap: 30px;
@@ -2376,7 +2372,7 @@ span {
   font-weight: 700;
   color: var(--bg-2);
   position: relative;
-  font-family: "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-family);
   position: absolute;
   top: 50%;
   left: 50%;
@@ -2527,7 +2523,7 @@ span {
   margin-right: 10px;
   font-size: 20px;
   font-weight: 0;
-  font-family: "Big Shoulders Display", sans-serif;
+  font-family: var(--font-family);
 }
 .footer-top .social-icon a {
   color: rgba(193, 193, 193, 0.7);
@@ -2659,7 +2655,7 @@ span {
 .footer-widget-wrapper-3 .footer-contact-item .contact-items .content h6 {
   color: rgba(193, 193, 193, 0.7);
   margin-top: 10px;
-  font-family: "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 400;
 }
@@ -3018,7 +3014,7 @@ span {
   display: inline-block;
   font-size: 18px;
   font-weight: 600;
-  font-family: "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-family);
 }
 .header-main .main-menu ul li:hover > a {
   color: var(--theme);
@@ -3819,7 +3815,7 @@ span {
 }
 .hero-1 .hero-content .hero-bottom .hero-btn-wrapper .video-btn .text {
   font-size: 14px;
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-weight: 600;
   line-height: 24px;
 }
@@ -3912,14 +3908,6 @@ span {
   }
 }
 .hero-2 .hero-content-wrappers {
-  text-align: center;
-}
-.hero-2 .hero-content-wrappers h6 {
-  color: var(--theme);
-  padding: 8px 24px;
-  border: var(--border-2);
-  border-radius: 100px;
-  display: inline-block;
   text-align: center;
 }
 .hero-2 .hero-content-wrappers h1 {
@@ -4096,7 +4084,7 @@ span {
   }
 }
 .hero-3 .hero-info a {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 600;
   color: rgba(249, 249, 249, 0.5);
@@ -4504,7 +4492,7 @@ span {
   transform: rotate(-45deg);
 }
 .news-1 .news-item .content .news-btn .link-btn {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-style: normal;
   font-weight: 600;
@@ -4538,7 +4526,7 @@ span {
   z-index: 9;
 }
 .news-1 .news-item .content .news-btns a {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 600;
   position: relative;
@@ -4771,7 +4759,7 @@ span {
   transform: rotate(-45deg);
 }
 .news-item-3 .content .news-btn .link-btn {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-style: normal;
   font-weight: 600;
@@ -4805,7 +4793,7 @@ span {
   z-index: 9;
 }
 .news-item-3 .content .news-btns a {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 600;
   position: relative;
@@ -5036,7 +5024,7 @@ span {
   transform: rotate(-45deg);
 }
 .news-standard-wrapper .news-standard-items .news-content .news-btn .link-btn {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-style: normal;
   font-weight: 600;
@@ -5189,7 +5177,7 @@ span {
   padding: 5px 18px;
   background-color: var(--theme);
   color: var(--bg-2);
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 600;
 }
@@ -5234,7 +5222,7 @@ span {
   }
 }
 .preloader .animation-preloader .txt-loading {
-  font: bold 5em "Big Shoulders Display", sans-serif, "Bricolage Grotesque", sans-serif;
+  font: bold 5em var(--font-family);
   text-align: center;
   user-select: none;
 }
@@ -5277,7 +5265,7 @@ span {
   content: attr(data-text-preloader);
   left: 0;
   opacity: 0;
-  font-family: "Big Shoulders Display", sans-serif;
+  font-family: var(--font-family);
   position: absolute;
   top: -3px;
   transform: rotateY(-90deg);
@@ -5463,7 +5451,7 @@ input.main-search-input::placeholder {
 }
 .price-wrapper .price-item .content h3 span {
   color: var(--text);
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-style: normal;
   font-weight: 600;
@@ -6033,59 +6021,28 @@ input.main-search-input::placeholder {
     margin-bottom: 0;
   }
 }
-.section-title span {
-  font-size: 20px;
-  font-family: "Big Shoulders Display", sans-serif;
-  font-weight: 700;
-  color: var(--header);
-  background-clip: text;
-  line-height: 1;
-  display: inline-block;
-  margin-bottom: 10px;
-}
-.section-title span img {
-  margin-right: 10px;
-  margin-left: 10px;
-}
-.section-title span.style-2 {
-  color: var(--theme);
-  padding: 8px 24px;
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 1.25rem;
   border: var(--border-2);
   border-radius: 100px;
-}
-@media (max-width: 991px) {
-  .section-title span.style-2 {
-    padding: 5px 24px;
-  }
-}
-.section-title span.style-3 {
   color: var(--theme);
+  font-size: clamp(0.875rem, 2vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+.section-label img {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  object-fit: contain;
 }
 .section-title h2 span {
-  color: var(--theme) !important;
-  font-size: 56px;
-  line-height: 114%;
-  font-weight: 800;
-}
-@media (max-width: 1199px) {
-  .section-title h2 span {
-    font-size: 40px;
-  }
-}
-@media (max-width: 991px) {
-  .section-title h2 span {
-    font-size: 35px;
-  }
-}
-@media (max-width: 767px) {
-  .section-title h2 span {
-    font-size: 30px;
-  }
-}
-@media (max-width: 575px) {
-  .section-title h2 span {
-    font-size: 30px;
-  }
+  color: var(--theme);
 }
 
 .section-title-area {
@@ -6193,9 +6150,6 @@ input.main-search-input::placeholder {
     display: none;
   }
 }
-.service-1 .section-title span {
-  color: var(--white);
-}
 .service-1 .section-title h2 {
   color: var(--white);
 }
@@ -6243,7 +6197,7 @@ input.main-search-input::placeholder {
   }
 }
 .service-wrapper .services-item .head span {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -6470,7 +6424,7 @@ input.main-search-input::placeholder {
 }
 .service-3 span a {
   color: var(--theme);
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-style: normal;
   font-weight: 600;
@@ -6501,7 +6455,7 @@ input.main-search-input::placeholder {
   align-items: center;
   justify-content: space-between;
   background-color: var(--bg);
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 600;
   line-height: 24px;
@@ -6635,7 +6589,6 @@ input.main-search-input::placeholder {
     display: none;
   }
 }
-.testimonials-1 .section-title span,
 .testimonials-1 .section-title h2 {
   color: var(--white);
 }
@@ -6683,7 +6636,7 @@ input.main-search-input::placeholder {
   border-radius: 50%;
 }
 .testimonials-1 .testimonials-item p {
-  font-family: "Big Shoulders Display", sans-serif;
+  font-family: var(--font-family);
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -6758,7 +6711,7 @@ input.main-search-input::placeholder {
   }
 }
 .testimonials-2 .testimonials-item p {
-  font-family: "Big Shoulders Display", sans-serif;
+  font-family: var(--font-family);
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -6834,7 +6787,7 @@ input.main-search-input::placeholder {
   color: #ecb014;
 }
 .testimonials-3 .testimonials-card-item .content p {
-  font-family: Manrope;
+  font-family: var(--font-family);
   font-size: 20px;
   font-weight: 700;
   color: #bdbdbe;
@@ -6928,7 +6881,7 @@ input.main-search-input::placeholder {
 .testimonials-wrapper .testimonial-box-items .testi-content p {
   color: var(--white);
   font-size: 18px;
-  font-family: "Big Shoulders Display", sans-serif;
+  font-family: var(--font-family);
   font-weight: 600;
   letter-spacing: 0.5px;
 }
