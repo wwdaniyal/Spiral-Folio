@@ -82,7 +82,8 @@
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
-    gap: clamp(.85rem, 4vw, 4.5rem);
+    row-gap: clamp(.425rem, 2vw, 2.25rem);
+    column-gap: clamp(.255rem, 1.2vw, 1.35rem);
 }
 
 .folio-art {
@@ -138,7 +139,7 @@
 
 @media (768px <= width < 992px) {
     .folio-art:nth-child(even) {
-        margin-top: clamp(1.5rem, 4vw, 3.25rem);
+        top: clamp(1.5rem, 4vw, 3.25rem);
     }
 }
 
@@ -148,6 +149,6 @@
     }
 
     .folio-art:nth-child(3n + 2) {
-        margin-top: clamp(1.5rem, 4vw, 3.25rem);
+        top: clamp(1.5rem, 4vw, 3.25rem);
     }
 }
