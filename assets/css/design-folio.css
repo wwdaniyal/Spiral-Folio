@@ -102,6 +102,16 @@
     object-fit: cover;
 }
 
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .folio-art img {
+        transition: transform 250ms ease;
+    }
+
+    .folio-art:hover img {
+        transform: scale(1.1);
+    }
+}
+
 .folio-art i {
     position: absolute;
     right: .65rem;
@@ -126,8 +136,18 @@
     outline-offset: 4px;
 }
 
-@media (min-width: 768px) {
+@media (768px <= width < 992px) {
     .folio-art:nth-child(even) {
+        margin-top: clamp(1.5rem, 4vw, 3.25rem);
+    }
+}
+
+@media (min-width: 992px) {
+    .folio-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .folio-art:nth-child(3n + 2) {
         margin-top: clamp(1.5rem, 4vw, 3.25rem);
     }
 }
